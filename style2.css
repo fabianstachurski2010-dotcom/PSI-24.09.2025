@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+}
+header {
+    padding: 20px;
+    background-color: rgb(80, 80, 80);
+    color: white;
+    text-align: center;
+}
+aside {
+    background-color: rgb(192, 192, 192);
+    width: 25%;
+    float: left;
+    height: 300px;
+}
+section {
+    width: 75%;
+    float: right;
+}
+footer {
+    color: white;
+    background-color: rgb(80, 80, 80);
+    text-align: center;
+    padding: 10px;
+    clear: both;
+}
+ul {
+    padding: 5px;
+}

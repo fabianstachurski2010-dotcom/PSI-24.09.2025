@@ -1,0 +1,41 @@
+div {
+    background-color: aqua;
+    height: 50px;
+}
+
+.one {
+    background-color: rgb(244, 67, 173);
+    float: left;
+    width: 20%;
+}
+.two {
+    background-color: rgb(74, 13, 50);
+    float: right;
+    width: 80%;
+}
+.three {
+    background-color: rgb(67, 244, 244);
+    clear: both;
+    float: left;
+    width: 20%;
+}
+.four {
+    background-color: rgb(91, 244, 67);
+    float: right;
+    width: 80%;
+}
+.five {
+    background-color: rgb(244, 212, 67);
+    clear: both;
+    float: left;
+    width: 20%;
+}
+.six {
+    background-color: rgb(244, 67, 67);
+    float: right;
+    width: 80%;
+}
+.seven {
+    background-color: rgb(244, 67, 173);
+    clear: both;
+}
